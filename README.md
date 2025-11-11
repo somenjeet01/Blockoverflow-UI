@@ -1,69 +1,54 @@
-# Welcome to your Lovable project
+# Blockover-Flow-UI
 
-## Project info
+A blockchain-powered Q&A platform inspired by Stack Overflow — offering a clean, responsive interface where developers can ask, answer, and earn crypto rewards. Features include tag-based navigation, upvote/downvote interactions, transparent reputation tracking, and decentralized data storage for trust and immutability.
 
-**URL**: https://lovable.dev/projects/6389cb3f-bbe9-4019-9613-dfc98e7a6ac2
+## Features
 
-## How can I edit this code?
+- Tag-based navigation
+- Upvote/Downvote interactions
+- Transparent reputation tracking
+- Decentralized data storage
 
-There are several ways of editing your application.
+## Installation
 
-**Use Lovable**
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/somenjeet01/Blockover-Flow-UI.git
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd Blockover-Flow-UI
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/6389cb3f-bbe9-4019-9613-dfc98e7a6ac2) and start prompting.
+## Usage
 
-Changes made via Lovable will be committed automatically to this repo.
+1. Start the development server:
+   ```bash
+   npm run dev
+   ```
+2. Open your browser and navigate to `http://localhost:5173`.
 
-**Use your preferred IDE**
+## Contributing
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+1. Fork the repository.
+2. Create a new branch:
+   ```bash
+   git checkout -b feature/your-feature-name
+   ```
+3. Commit your changes:
+   ```bash
+   git commit -m "Add your message here"
+   ```
+4. Push to the branch:
+   ```bash
+   git push origin feature/your-feature-name
+   ```
+5. Open a pull request.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## License
 
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with .
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/6389cb3f-bbe9-4019-9613-dfc98e7a6ac2) and click on Share -> Publish.
-
-## I want to use a custom domain - is that possible?
-
-We don't support custom domains (yet). If you want to deploy your project under your own domain then we recommend using Netlify. Visit our docs for more details: [Custom domains](https://docs.lovable.dev/tips-tricks/custom-domain/)
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
